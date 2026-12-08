@@ -5,7 +5,7 @@
 <th>Size</th>
 <th>Arch</th>
 <th>Info</th>
-<th>Ranking score</th>
+<th>Score</th>
 </tr></thead>
 <tbody>
 <tr>
@@ -141,8 +141,8 @@
 <td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">deepseek-ai/DeepSeek-V4.1-Flash-1017</a></td>
 <td>generative</td>
 <td>763B</td>
-<td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
+<td>MoE</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
 <td><details>
 <summary><strong>60.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
@@ -293,8 +293,8 @@
 <td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">zai-org/GLM-5.3-Flash</a></td>
 <td>generative</td>
 <td>321B</td>
-<td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
+<td>MoE</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
 <td><details>
 <summary><strong>51.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
@@ -473,8 +473,8 @@
 <td><a href="https://huggingface.co/openbmb/MiniCPM5-2B">openbmb/MiniCPM5-2B</a></td>
 <td>generative</td>
 <td>3B</td>
-<td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: unknown; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
+<td>dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: dense; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
 <td><details>
 <summary><strong>47.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
@@ -526,12 +526,12 @@
 <summary>Ranking and interpretation</summary>
 
 - Model names link to Hugging Face. Sizes are rounded total parameters in billions (B) or trillions (T); active counts and quantization/counting caveats are in Info. Use horizontal scrolling to view all columns.
-- Click a Ranking score to inspect its normalized inputs and weighted contributions. Info starts with the model's purpose, followed by notes and raw repository likes and 30-day downloads. These base counters do not directly determine the ranking. Info is also expandable and closed by default.
+- Click a Score to inspect its normalized inputs and weighted contributions. Info starts with the model's purpose, followed by notes and raw repository likes and 30-day downloads. These base counters do not directly determine the ranking. Info is also expandable and closed by default.
 - Default priority: general-purpose generative models, then coding/agentic models, then other models (including embeddings), then medical, audio, video, graphics and specialized vision models. General assistants are not demoted merely for supporting multimodal inputs.
 - Popularity score uses momentum (35%), download adoption (20%), likes (10%), recency (15%), and recent derivative adoption across external publishers (20%). Scores are relative to this candidate cohort, not an absolute quality measurement. Popularity rank preserves the ordering before purpose preferences.
 - Downloads are Hugging Face's rolling 30-day request counters, not unique users. Likes are cumulative. Repo creation dates approximate availability, not verified release dates.
 - Fine-tunes, adapters, quantizations and merges strengthen their explicitly declared base lineage. Derived-model counts are observed lower bounds; a `+` means a scan was capped or incomplete. External publishers are a diversity proxy, not verified independent people.
-- Purpose, size, architecture and modality labels are inferred from publisher cards and Hub metadata. Unknown information stays unknown. Quantized tensor counts can differ from logical parameter counts.
+- Purpose, size, architecture and modality labels are inferred from publisher cards, config.json and Hub metadata. Unknown information stays unknown. Quantized tensor counts can differ from logical parameter counts.
 
 </details>
 
