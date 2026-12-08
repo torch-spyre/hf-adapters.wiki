@@ -2,7 +2,7 @@
 <thead><tr>
 <th>Model</th>
 <th>Type</th>
-<th>Size (B)</th>
+<th>Size</th>
 <th>Arch</th>
 <th>Additional info</th>
 <th>Base Stats</th>
@@ -12,7 +12,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen/Qwen4-35B-A3B</a></td>
 <td>generative</td>
-<td>35</td>
+<td>35B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 6,396</li><li><strong>Downloads (30d):</strong> 133,411</li></ul></details></td>
@@ -39,7 +39,7 @@
 <tr>
 <td><a href="https://huggingface.co/thinkingmachines/Inkling-2-Mini">thinkingmachines/Inkling-2-Mini</a></td>
 <td>generative</td>
-<td>26</td>
+<td>26B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 4,573</li><li><strong>Downloads (30d):</strong> 368,402</li></ul></details></td>
@@ -66,7 +66,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen/Qwen3.8-27B</a></td>
 <td>generative</td>
-<td>27</td>
+<td>27B</td>
 <td>dense</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: dense; Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 21,134</li><li><strong>Downloads (30d):</strong> 4,291,920</li></ul></details></td>
@@ -93,7 +93,7 @@
 <tr>
 <td><a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">openbmb/MiniCPM5-15B-A2.5B</a></td>
 <td>generative</td>
-<td>15</td>
+<td>15B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 964</li><li><strong>Downloads (30d):</strong> 16,940</li></ul></details></td>
@@ -119,7 +119,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen/Qwen3.8-Flash-Next</a></td>
 <td>generative</td>
-<td>125</td>
+<td>125B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 7,141</li><li><strong>Downloads (30d):</strong> 634,048</li></ul></details></td>
@@ -146,7 +146,7 @@
 <tr>
 <td><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017">deepseek-ai/DeepSeek-V4.1-Flash-1017</a></td>
 <td>generative</td>
-<td>763</td>
+<td>763B</td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
@@ -173,7 +173,7 @@
 <tr>
 <td><a href="https://huggingface.co/RecursiveSI/flint-v1.1">RecursiveSI/flint-v1.1</a></td>
 <td>generative</td>
-<td>40</td>
+<td>40B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 271</li><li><strong>Downloads (30d):</strong> 3,290</li></ul></details></td>
@@ -199,7 +199,7 @@
 <tr>
 <td><a href="https://huggingface.co/black-forest-labs/flung-8b">black-forest-labs/flung-8b</a></td>
 <td>generative</td>
-<td>8</td>
+<td>8B</td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: unknown; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
@@ -225,7 +225,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3.5-9B-Base">Qwen/Qwen3.5-9B-Base</a></td>
 <td>generative</td>
-<td>9</td>
+<td>9B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 160</li><li><strong>Downloads (30d):</strong> 225,254</li></ul></details></td>
@@ -252,7 +252,7 @@
 <tr>
 <td><a href="https://huggingface.co/google/gemma-4-E4B">google/gemma-4-E4B</a></td>
 <td>generative</td>
-<td>5</td>
+<td>5B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p><p>Architecture: MoE; 3.8B active parameters per token (publisher-reported); Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 536</li><li><strong>Downloads (30d):</strong> 359,303</li></ul></details></td>
@@ -278,7 +278,7 @@
 <tr>
 <td><a href="https://huggingface.co/moonshotai/Kimi-K3.1-Pro">moonshotai/Kimi-K3.1-Pro</a></td>
 <td>generative</td>
-<td>2800</td>
+<td>2.8T</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 1,925</li><li><strong>Downloads (30d):</strong> 139,722</li></ul></details></td>
@@ -304,7 +304,7 @@
 <tr>
 <td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">zai-org/GLM-5.3-Flash</a></td>
 <td>generative</td>
-<td>321</td>
+<td>321B</td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
@@ -331,7 +331,7 @@
 <tr>
 <td><a href="https://huggingface.co/thinkingmachines/Inkling-2-Small">thinkingmachines/Inkling-2-Small</a></td>
 <td>generative</td>
-<td>594</td>
+<td>594B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 685</li><li><strong>Downloads (30d):</strong> 209,788</li></ul></details></td>
@@ -357,7 +357,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3.5-4B-Base">Qwen/Qwen3.5-4B-Base</a></td>
 <td>generative</td>
-<td>4</td>
+<td>4B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 129</li><li><strong>Downloads (30d):</strong> 293,293</li></ul></details></td>
@@ -384,7 +384,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3-0.6B-Base">Qwen/Qwen3-0.6B-Base</a></td>
 <td>generative</td>
-<td>1</td>
+<td>1B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 222</li><li><strong>Downloads (30d):</strong> 447,550</li></ul></details></td>
@@ -411,7 +411,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3-4B-Base">Qwen/Qwen3-4B-Base</a></td>
 <td>generative</td>
-<td>4</td>
+<td>4B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 113</li><li><strong>Downloads (30d):</strong> 480,238</li></ul></details></td>
@@ -438,7 +438,7 @@
 <tr>
 <td><a href="https://huggingface.co/Qwen/Qwen3.5-0.8B-Base">Qwen/Qwen3.5-0.8B-Base</a></td>
 <td>generative</td>
-<td>1</td>
+<td>1B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 137</li><li><strong>Downloads (30d):</strong> 593,523</li></ul></details></td>
@@ -465,7 +465,7 @@
 <tr>
 <td><a href="https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF">soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF</a></td>
 <td>generative</td>
-<td>35</td>
+<td>35B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 87</li><li><strong>Downloads (30d):</strong> 87,560</li></ul></details></td>
@@ -491,7 +491,7 @@
 <tr>
 <td><a href="https://huggingface.co/openbmb/MiniCPM5-2B">openbmb/MiniCPM5-2B</a></td>
 <td>generative</td>
-<td>3</td>
+<td>3B</td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: unknown; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
@@ -517,7 +517,7 @@
 <tr>
 <td><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B">unsloth/Qwen4-35B-A3B</a></td>
 <td>generative</td>
-<td>35</td>
+<td>35B</td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td><details><summary>Details</summary><ul><li><strong>Likes:</strong> 35</li><li><strong>Downloads (30d):</strong> 4,956</li></ul></details></td>
@@ -546,7 +546,7 @@
 <details>
 <summary>Ranking and interpretation</summary>
 
-- Model names link to Hugging Face. Sizes are rounded total billions of parameters; active counts and quantization/counting caveats are in Additional info. Use horizontal scrolling to view all columns.
+- Model names link to Hugging Face. Sizes are rounded total parameters in billions (B) or trillions (T); active counts and quantization/counting caveats are in Additional info. Use horizontal scrolling to view all columns.
 - Click a Ranking score to inspect its normalized inputs and weighted contributions. Base Stats contains raw repository likes and 30-day downloads; they do not directly determine the ranking. Additional info starts with the model's purpose. Additional info and Base Stats are also expandable and closed by default.
 - Default priority: general-purpose generative models, then coding/agentic models, then other models (including embeddings), then medical, audio, video, graphics and specialized vision models. General assistants are not demoted merely for supporting multimodal inputs.
 - Popularity score uses momentum (35%), download adoption (20%), likes (10%), recency (15%), and recent derivative adoption across external publishers (20%). Scores are relative to this candidate cohort, not an absolute quality measurement. Popularity rank preserves the ordering before purpose preferences.
