@@ -192,8 +192,8 @@
 <td><a href="https://huggingface.co/black-forest-labs/flung-8b">black-forest-labs/flung-8b</a></td>
 <td>generative</td>
 <td>8B</td>
-<td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: unknown; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
+<td>dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: dense; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
 <td><details>
 <summary><strong>57.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
