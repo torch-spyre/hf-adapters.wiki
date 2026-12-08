@@ -34,7 +34,7 @@
 </details></td>
 <td>generative</td>
 <td>35</td>
-<td>General-purpose multimodal text and image understanding; coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>6,396</td>
@@ -63,7 +63,7 @@
 </details></td>
 <td>generative</td>
 <td>26</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td>4,573</td>
@@ -92,7 +92,7 @@
 </details></td>
 <td>generative</td>
 <td>27</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>dense</td>
 <td><details><summary>Details</summary><p>Architecture: dense; Multimodal</p></details></td>
 <td>21,134</td>
@@ -120,7 +120,7 @@
 </details></td>
 <td>generative</td>
 <td>15</td>
-<td>General-purpose text generation and conversation; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p></details></td>
 <td>964</td>
@@ -149,7 +149,7 @@
 </details></td>
 <td>generative</td>
 <td>125</td>
-<td>General-purpose multimodal text and image understanding; tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>7,141</td>
@@ -178,7 +178,7 @@
 </details></td>
 <td>generative</td>
 <td>763</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p>Architecture: unknown; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p></details></td>
 <td>5,473</td>
@@ -206,7 +206,7 @@
 </details></td>
 <td>generative</td>
 <td>40</td>
-<td>General-purpose text generation and conversation; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p></details></td>
 <td>271</td>
@@ -234,7 +234,7 @@
 </details></td>
 <td>generative</td>
 <td>8</td>
-<td>General-purpose text generation and conversation</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation</p></details></td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p>Architecture: unknown; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>332</td>
@@ -263,7 +263,7 @@
 </details></td>
 <td>generative</td>
 <td>9</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; Multimodal</p></details></td>
 <td>160</td>
@@ -291,7 +291,7 @@
 </details></td>
 <td>generative</td>
 <td>5</td>
-<td>Multimodal generation; supported modalities need verification; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 3.8B active parameters per token (publisher-reported); Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>536</td>
@@ -319,7 +319,7 @@
 </details></td>
 <td>generative</td>
 <td>2800</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td>1,925</td>
@@ -348,7 +348,7 @@
 </details></td>
 <td>generative</td>
 <td>321</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p>Architecture: unknown; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p></details></td>
 <td>3,244</td>
@@ -376,7 +376,7 @@
 </details></td>
 <td>generative</td>
 <td>594</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td>685</td>
@@ -405,7 +405,7 @@
 </details></td>
 <td>generative</td>
 <td>4</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>129</td>
@@ -434,7 +434,7 @@
 </details></td>
 <td>generative</td>
 <td>1</td>
-<td>General-purpose text generation and conversation; reasoning, coding</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation; reasoning, coding</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; Single-modality inputs</p></details></td>
 <td>222</td>
@@ -463,7 +463,7 @@
 </details></td>
 <td>generative</td>
 <td>4</td>
-<td>General-purpose text generation and conversation; reasoning, coding</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation; reasoning, coding</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; Single-modality inputs</p></details></td>
 <td>113</td>
@@ -492,7 +492,7 @@
 </details></td>
 <td>generative</td>
 <td>1</td>
-<td>General-purpose multimodal text and image understanding; reasoning, coding</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; reasoning, coding</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; Multimodal</p></details></td>
 <td>137</td>
@@ -520,7 +520,7 @@
 </details></td>
 <td>generative</td>
 <td>35</td>
-<td>General-purpose multimodal text and image understanding; tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal</p></details></td>
 <td>87</td>
@@ -548,7 +548,7 @@
 </details></td>
 <td>generative</td>
 <td>3</td>
-<td>General-purpose text generation and conversation; reasoning, coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose text generation and conversation; reasoning, coding, tool use</p></details></td>
 <td>unknown</td>
 <td><details><summary>Details</summary><p>Architecture: unknown; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p></details></td>
 <td>1,403</td>
@@ -576,7 +576,7 @@
 </details></td>
 <td>generative</td>
 <td>35</td>
-<td>General-purpose multimodal text and image understanding; coding, tool use</td>
+<td><details><summary>Details</summary><p>General-purpose multimodal text and image understanding; coding, tool use</p></details></td>
 <td>MoE</td>
 <td><details><summary>Details</summary><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p></details></td>
 <td>35</td>
