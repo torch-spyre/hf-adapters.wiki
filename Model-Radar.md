@@ -4,8 +4,8 @@
 <th>Type</th>
 <th>Size</th>
 <th>Arch</th>
-<th>Info</th>
-<th>Score</th>
+<th width="110">Info</th>
+<th width="100">Score</th>
 </tr></thead>
 <tbody>
 <tr>
