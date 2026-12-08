@@ -5,7 +5,7 @@
 <th>Type</th>
 <th>Size (B)</th>
 <th>Purpose</th>
-<th>Architecture / vectors</th>
+<th>Arch</th>
 <th>Additional info</th>
 <th>Base likes</th>
 <th>Base downloads (30d)</th>
