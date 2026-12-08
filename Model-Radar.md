@@ -4,7 +4,7 @@
 <th>Type</th>
 <th>Size</th>
 <th>Arch</th>
-<th>Additional info</th>
+<th>Info</th>
 <th>Ranking score</th>
 </tr></thead>
 <tbody>
@@ -13,11 +13,11 @@
 <td>generative</td>
 <td>35B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 6,396</li><li><strong>Downloads (30d):</strong> 133,411</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 6,396</li><li><strong>Downloads (30d):</strong> 133,411</li></ul></details></td>
 <td><details>
 <summary><strong>97.2</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 5,486.000; normalized 1.000000. 35.0 maximum points × 1.000000 = <strong>35.0000 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 3,687,934.484; normalized 1.000000. 20.0 maximum points × 1.000000 = <strong>20.0000 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -39,11 +39,11 @@
 <td>generative</td>
 <td>26B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p><ul><li><strong>Likes:</strong> 4,573</li><li><strong>Downloads (30d):</strong> 368,402</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 4,573</li><li><strong>Downloads (30d):</strong> 368,402</li></ul></details></td>
 <td><details>
 <summary><strong>77.9</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 279.000; normalized 0.654437. 35.0 maximum points × 0.654437 = <strong>22.9053 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 576,854.638; normalized 0.877304. 20.0 maximum points × 0.877304 = <strong>17.5461 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -65,11 +65,11 @@
 <td>generative</td>
 <td>27B</td>
 <td>dense</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: dense; Multimodal</p><ul><li><strong>Likes:</strong> 21,134</li><li><strong>Downloads (30d):</strong> 4,291,920</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 21,134</li><li><strong>Downloads (30d):</strong> 4,291,920</li></ul></details></td>
 <td><details>
 <summary><strong>67.5</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 133.200; normalized 0.569019. 35.0 maximum points × 0.569019 = <strong>19.9157 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 1,011,577.498; normalized 0.914451. 20.0 maximum points × 0.914451 = <strong>18.2890 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -91,11 +91,11 @@
 <td>generative</td>
 <td>15B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><ul><li><strong>Likes:</strong> 964</li><li><strong>Downloads (30d):</strong> 16,940</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 964</li><li><strong>Downloads (30d):</strong> 16,940</li></ul></details></td>
 <td><details>
 <summary><strong>64.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 251.500; normalized 0.642430. 35.0 maximum points × 0.642430 = <strong>22.4851 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 13,184.005; normalized 0.627412. 20.0 maximum points × 0.627412 = <strong>12.5482 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -116,11 +116,11 @@
 <td>generative</td>
 <td>125B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 7,141</li><li><strong>Downloads (30d):</strong> 634,048</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 7,141</li><li><strong>Downloads (30d):</strong> 634,048</li></ul></details></td>
 <td><details>
 <summary><strong>63.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 106.200; normalized 0.542929. 35.0 maximum points × 0.542929 = <strong>19.0025 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 738,173.494; normalized 0.893612. 20.0 maximum points × 0.893612 = <strong>17.8722 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -142,11 +142,11 @@
 <td>generative</td>
 <td>763B</td>
 <td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
 <td><details>
 <summary><strong>60.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 63.500; normalized 0.483926. 35.0 maximum points × 0.483926 = <strong>16.9374 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 114,879.973; normalized 0.770582. 20.0 maximum points × 0.770582 = <strong>15.4116 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -168,11 +168,11 @@
 <td>generative</td>
 <td>40B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><ul><li><strong>Likes:</strong> 271</li><li><strong>Downloads (30d):</strong> 3,290</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 271</li><li><strong>Downloads (30d):</strong> 3,290</li></ul></details></td>
 <td><details>
 <summary><strong>59.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 74.000; normalized 0.501442. 35.0 maximum points × 0.501442 = <strong>17.5505 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 21,412.080; normalized 0.659483. 20.0 maximum points × 0.659483 = <strong>13.1897 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -193,11 +193,11 @@
 <td>generative</td>
 <td>8B</td>
 <td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: unknown; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: unknown; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
 <td><details>
 <summary><strong>57.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 225.000; normalized 0.629553. 35.0 maximum points × 0.629553 = <strong>22.0343 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 2,575.765; normalized 0.519444. 20.0 maximum points × 0.519444 = <strong>10.3889 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -218,11 +218,11 @@
 <td>generative</td>
 <td>9B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><ul><li><strong>Likes:</strong> 160</li><li><strong>Downloads (30d):</strong> 225,254</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 160</li><li><strong>Downloads (30d):</strong> 225,254</li></ul></details></td>
 <td><details>
 <summary><strong>57.7</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 153.900; normalized 0.585679. 35.0 maximum points × 0.585679 = <strong>20.4988 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 281,785.041; normalized 0.829922. 20.0 maximum points × 0.829922 = <strong>16.5984 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -244,11 +244,11 @@
 <td>generative</td>
 <td>5B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p><p>Architecture: MoE; 3.8B active parameters per token (publisher-reported); Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 536</li><li><strong>Downloads (30d):</strong> 359,303</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p><p>Architecture: MoE; 3.8B active parameters per token (publisher-reported); Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 536</li><li><strong>Downloads (30d):</strong> 359,303</li></ul></details></td>
 <td><details>
 <summary><strong>57.2</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 402.300; normalized 0.696816. 35.0 maximum points × 0.696816 = <strong>24.3886 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 158,202.044; normalized 0.791745. 20.0 maximum points × 0.791745 = <strong>15.8349 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -269,11 +269,11 @@
 <td>generative</td>
 <td>2.8T</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p><ul><li><strong>Likes:</strong> 1,925</li><li><strong>Downloads (30d):</strong> 139,722</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,925</li><li><strong>Downloads (30d):</strong> 139,722</li></ul></details></td>
 <td><details>
 <summary><strong>52.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 38.500; normalized 0.426974. 35.0 maximum points × 0.426974 = <strong>14.9441 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 9,591.237; normalized 0.606373. 20.0 maximum points × 0.606373 = <strong>12.1275 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -294,11 +294,11 @@
 <td>generative</td>
 <td>321B</td>
 <td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: unknown; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
 <td><details>
 <summary><strong>51.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 26.000; normalized 0.382786. 35.0 maximum points × 0.382786 = <strong>13.3975 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 231,652.383; normalized 0.816966. 20.0 maximum points × 0.816966 = <strong>16.3393 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -320,11 +320,11 @@
 <td>generative</td>
 <td>594B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p><ul><li><strong>Likes:</strong> 685</li><li><strong>Downloads (30d):</strong> 209,788</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 685</li><li><strong>Downloads (30d):</strong> 209,788</li></ul></details></td>
 <td><details>
 <summary><strong>51.4</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 30.000; normalized 0.398831. 35.0 maximum points × 0.398831 = <strong>13.9591 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 11,031.814; normalized 0.615627. 20.0 maximum points × 0.615627 = <strong>12.3125 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -345,11 +345,11 @@
 <td>generative</td>
 <td>4B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 129</li><li><strong>Downloads (30d):</strong> 293,293</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 129</li><li><strong>Downloads (30d):</strong> 293,293</li></ul></details></td>
 <td><details>
 <summary><strong>51.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 36.900; normalized 0.422171. 35.0 maximum points × 0.422171 = <strong>14.7760 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 119,575.771; normalized 0.773232. 20.0 maximum points × 0.773232 = <strong>15.4646 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -371,11 +371,11 @@
 <td>generative</td>
 <td>1B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><ul><li><strong>Likes:</strong> 222</li><li><strong>Downloads (30d):</strong> 447,550</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 222</li><li><strong>Downloads (30d):</strong> 447,550</li></ul></details></td>
 <td><details>
 <summary><strong>50.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 22.500; normalized 0.366661. 35.0 maximum points × 0.366661 = <strong>12.8331 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 835,664.408; normalized 0.901816. 20.0 maximum points × 0.901816 = <strong>18.0363 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -397,11 +397,11 @@
 <td>generative</td>
 <td>4B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><ul><li><strong>Likes:</strong> 113</li><li><strong>Downloads (30d):</strong> 480,238</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 113</li><li><strong>Downloads (30d):</strong> 480,238</li></ul></details></td>
 <td><details>
 <summary><strong>50.3</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 41.400; normalized 0.435202. 35.0 maximum points × 0.435202 = <strong>15.2321 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 252,752.495; normalized 0.822731. 20.0 maximum points × 0.822731 = <strong>16.4546 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -423,11 +423,11 @@
 <td>generative</td>
 <td>1B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><ul><li><strong>Likes:</strong> 137</li><li><strong>Downloads (30d):</strong> 593,523</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 137</li><li><strong>Downloads (30d):</strong> 593,523</li></ul></details></td>
 <td><details>
 <summary><strong>49.4</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 39.600; normalized 0.430164. 35.0 maximum points × 0.430164 = <strong>15.0557 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 84,664.944; normalized 0.750399. 20.0 maximum points × 0.750399 = <strong>15.0080 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -449,11 +449,11 @@
 <td>generative</td>
 <td>35B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal</p><ul><li><strong>Likes:</strong> 87</li><li><strong>Downloads (30d):</strong> 87,560</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 87</li><li><strong>Downloads (30d):</strong> 87,560</li></ul></details></td>
 <td><details>
 <summary><strong>47.7</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 49.000; normalized 0.454351. 35.0 maximum points × 0.454351 = <strong>15.9023 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 28,430.297; normalized 0.678231. 20.0 maximum points × 0.678231 = <strong>13.5646 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -474,11 +474,11 @@
 <td>generative</td>
 <td>3B</td>
 <td>unknown</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: unknown; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: unknown; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
 <td><details>
 <summary><strong>47.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 26.550; normalized 0.385128. 35.0 maximum points × 0.385128 = <strong>13.4795 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 41,113.463; normalized 0.702626. 20.0 maximum points × 0.702626 = <strong>14.0525 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -499,11 +499,11 @@
 <td>generative</td>
 <td>35B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><ul><li><strong>Likes:</strong> 35</li><li><strong>Downloads (30d):</strong> 4,956</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 35</li><li><strong>Downloads (30d):</strong> 4,956</li></ul></details></td>
 <td><details>
 <summary><strong>46.7</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Additional info are raw repository counters, not the ranking inputs below.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
 <li><strong>Trending momentum:</strong> input 34.000; normalized 0.412926. 35.0 maximum points × 0.412926 = <strong>14.4524 points</strong>. Cohort maximum input: 5,486.000.</li>
 <li><strong>Family download activity:</strong> input 5,120.142; normalized 0.564868. 20.0 maximum points × 0.564868 = <strong>11.2974 points</strong>. Cohort maximum input: 3,687,934.484.</li>
@@ -525,8 +525,8 @@
 <details>
 <summary>Ranking and interpretation</summary>
 
-- Model names link to Hugging Face. Sizes are rounded total parameters in billions (B) or trillions (T); active counts and quantization/counting caveats are in Additional info. Use horizontal scrolling to view all columns.
-- Click a Ranking score to inspect its normalized inputs and weighted contributions. Additional info starts with the model's purpose, followed by notes and raw repository likes and 30-day downloads. These base counters do not directly determine the ranking. Additional info is also expandable and closed by default.
+- Model names link to Hugging Face. Sizes are rounded total parameters in billions (B) or trillions (T); active counts and quantization/counting caveats are in Info. Use horizontal scrolling to view all columns.
+- Click a Ranking score to inspect its normalized inputs and weighted contributions. Info starts with the model's purpose, followed by notes and raw repository likes and 30-day downloads. These base counters do not directly determine the ranking. Info is also expandable and closed by default.
 - Default priority: general-purpose generative models, then coding/agentic models, then other models (including embeddings), then medical, audio, video, graphics and specialized vision models. General assistants are not demoted merely for supporting multimodal inputs.
 - Popularity score uses momentum (35%), download adoption (20%), likes (10%), recency (15%), and recent derivative adoption across external publishers (20%). Scores are relative to this candidate cohort, not an absolute quality measurement. Popularity rank preserves the ordering before purpose preferences.
 - Downloads are Hugging Face's rolling 30-day request counters, not unique users. Likes are cumulative. Repo creation dates approximate availability, not verified release dates.
