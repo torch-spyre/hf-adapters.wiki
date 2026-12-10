@@ -13,24 +13,24 @@
 <td>Generative</td>
 <td>35B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 6,396</li><li><strong>Downloads (30d):</strong> 133,411</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 7,679</li><li><strong>Downloads (30d):</strong> 185,717</li></ul></details></td>
 <td><details>
-<summary><strong>97.2</strong></summary>
+<summary><strong>96.7</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 5,486.000; normalized 1.000000. 35.0 maximum points × 1.000000 = <strong>35.0000 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 3,687,934.484; normalized 1.000000. 20.0 maximum points × 1.000000 = <strong>20.0000 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 9,629.500; normalized 0.877588. 10.0 maximum points × 0.877588 = <strong>8.7759 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.895; normalized 0.895219. 15.0 maximum points × 0.895219 = <strong>13.4283 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 276.077; normalized 1.000000. 20.0 maximum points × 1.000000 = <strong>20.0000 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 6,323.000; normalized 1.000000. 35.0 maximum points × 1.000000 = <strong>35.0000 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 3,340,004.279; normalized 1.000000. 20.0 maximum points × 1.000000 = <strong>20.0000 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 12,962.917; normalized 0.905216. 10.0 maximum points × 0.905216 = <strong>9.0522 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.844; normalized 0.844293. 15.0 maximum points × 0.844293 = <strong>12.6644 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 278.155; normalized 1.000000. 20.0 maximum points × 1.000000 = <strong>20.0000 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 97.2042. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 96.7165. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 14,122,442.775. <strong>Age-adjusted family download proxy:</strong> 3,687,934.484.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 4.79 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 20,817,872.225. <strong>Age-adjusted family download proxy:</strong> 3,340,004.279.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 7.33 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -39,24 +39,24 @@
 <td>Generative</td>
 <td>26B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 4,573</li><li><strong>Downloads (30d):</strong> 368,402</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 3.4B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 4,209</li><li><strong>Downloads (30d):</strong> 399,778</li></ul></details></td>
 <td><details>
-<summary><strong>77.9</strong></summary>
+<summary><strong>77.5</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 279.000; normalized 0.654437. 35.0 maximum points × 0.654437 = <strong>22.9053 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 576,854.638; normalized 0.877304. 20.0 maximum points × 0.877304 = <strong>17.5461 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 7,110.500; normalized 0.848577. 10.0 maximum points × 0.848577 = <strong>8.4858 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.617; normalized 0.617181. 15.0 maximum points × 0.617181 = <strong>9.2577 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 256.631; normalized 0.987063. 20.0 maximum points × 0.987063 = <strong>19.7413 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 310.000; normalized 0.655818. 35.0 maximum points × 0.655818 = <strong>22.9536 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 542,666.179; normalized 0.879024. 20.0 maximum points × 0.879024 = <strong>17.5805 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 6,877.250; normalized 0.844631. 10.0 maximum points × 0.844631 = <strong>8.4463 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.582; normalized 0.582072. 15.0 maximum points × 0.582072 = <strong>8.7311 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 261.674; normalized 0.989194. 20.0 maximum points × 0.989194 = <strong>19.7839 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 77.9361. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 77.4954. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 8,556,784.625. <strong>Age-adjusted family download proxy:</strong> 576,854.638.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 20.89 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 9,518,252.175. <strong>Age-adjusted family download proxy:</strong> 542,666.179.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 23.42 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -65,24 +65,24 @@
 <td>Generative</td>
 <td>27B</td>
 <td>Dense</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 21,134</li><li><strong>Downloads (30d):</strong> 4,291,920</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: Dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 21,299</li><li><strong>Downloads (30d):</strong> 4,257,099</li></ul></details></td>
 <td><details>
 <summary><strong>67.5</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 133.200; normalized 0.569019. 35.0 maximum points × 0.569019 = <strong>19.9157 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 1,011,577.498; normalized 0.914451. 20.0 maximum points × 0.914451 = <strong>18.2890 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 34,618.275; normalized 1.000000. 10.0 maximum points × 1.000000 = <strong>10.0000 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.056; normalized 0.056255. 15.0 maximum points × 0.056255 = <strong>0.8438 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 178.501; normalized 0.922815. 20.0 maximum points × 0.922815 = <strong>18.4563 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 140.400; normalized 0.565760. 35.0 maximum points × 0.565760 = <strong>19.8016 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 980,185.616; normalized 0.918385. 20.0 maximum points × 0.918385 = <strong>18.3677 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 34,943.275; normalized 1.000000. 10.0 maximum points × 1.000000 = <strong>10.0000 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.053; normalized 0.053055. 15.0 maximum points × 0.053055 = <strong>0.7958 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 182.732; normalized 0.925727. 20.0 maximum points × 0.925727 = <strong>18.5145 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 67.5048. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 67.4797. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 28,178,488.525. <strong>Age-adjusted family download proxy:</strong> 1,011,577.498.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 124.56 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 27,915,499.925. <strong>Age-adjusted family download proxy:</strong> 980,185.616.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 127.09 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -91,50 +91,24 @@
 <td>Generative</td>
 <td>15B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 964</li><li><strong>Downloads (30d):</strong> 16,940</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,193</li><li><strong>Downloads (30d):</strong> 28,078</li></ul></details></td>
 <td><details>
-<summary><strong>64.0</strong></summary>
+<summary><strong>67.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 251.500; normalized 0.642430. 35.0 maximum points × 0.642430 = <strong>22.4851 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 13,184.005; normalized 0.627412. 20.0 maximum points × 0.627412 = <strong>12.5482 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 985.000; normalized 0.659543. 10.0 maximum points × 0.659543 = <strong>6.5954 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.639; normalized 0.639182. 15.0 maximum points × 0.639182 = <strong>9.5877 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 35.277; normalized 0.638514. 20.0 maximum points × 0.638514 = <strong>12.7703 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 572.000; normalized 0.725641. 35.0 maximum points × 0.725641 = <strong>25.3974 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 9,952.771; normalized 0.612836. 20.0 maximum points × 0.612836 = <strong>12.2567 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 1,218.250; normalized 0.679251. 10.0 maximum points × 0.679251 = <strong>6.7925 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.603; normalized 0.602821. 15.0 maximum points × 0.602821 = <strong>9.0423 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 43.677; normalized 0.674649. 20.0 maximum points × 0.674649 = <strong>13.4930 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 63.9867. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 66.9820. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 57,927.150. <strong>Age-adjusted family download proxy:</strong> 13,184.005.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 19.37 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
-</details></td>
-</tr>
-<tr>
-<td><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen/Qwen3.8-Flash-Next</a></td>
-<td>Generative</td>
-<td>125B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 7,141</li><li><strong>Downloads (30d):</strong> 634,048</li></ul></details></td>
-<td><details>
-<summary><strong>63.6</strong></summary>
-<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
-<ul>
-<li><strong>Trending momentum:</strong> input 106.200; normalized 0.542929. 35.0 maximum points × 0.542929 = <strong>19.0025 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 738,173.494; normalized 0.893612. 20.0 maximum points × 0.893612 = <strong>17.8722 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 10,808.025; normalized 0.888633. 10.0 maximum points × 0.888633 = <strong>8.8863 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.087; normalized 0.087262. 15.0 maximum points × 0.087262 = <strong>1.3089 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 103.696; normalized 0.826960. 20.0 maximum points × 0.826960 = <strong>16.5392 points</strong>. Cohort maximum input: 276.077.</li>
-</ul>
-<p><strong>Total:</strong> 63.6092. The total uses unrounded normalized signals; displayed values are rounded.</p>
-<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
-<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
-<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 21,651,688.475. <strong>Age-adjusted family download proxy:</strong> 738,173.494.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 105.56 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
-<p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
+<p><strong>Weighted family downloads (30d):</strong> 78,651.100. <strong>Age-adjusted family download proxy:</strong> 9,952.771.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 21.91 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
@@ -142,24 +116,50 @@
 <td>Generative</td>
 <td>763B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 5,473</li><li><strong>Downloads (30d):</strong> 525,780</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 5,658</li><li><strong>Downloads (30d):</strong> 523,386</li></ul></details></td>
 <td><details>
-<summary><strong>60.8</strong></summary>
+<summary><strong>62.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 63.500; normalized 0.483926. 35.0 maximum points × 0.483926 = <strong>16.9374 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 114,879.973; normalized 0.770582. 20.0 maximum points × 0.770582 = <strong>15.4116 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 6,861.275; normalized 0.845164. 10.0 maximum points × 0.845164 = <strong>8.4516 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.302; normalized 0.302190. 15.0 maximum points × 0.302190 = <strong>4.5328 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 75.571; normalized 0.771336. 20.0 maximum points × 0.771336 = <strong>15.4267 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 113.000; normalized 0.541150. 35.0 maximum points × 0.541150 = <strong>18.9402 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 109,162.346; normalized 0.772267. 20.0 maximum points × 0.772267 = <strong>15.4453 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 7,082.025; normalized 0.847436. 10.0 maximum points × 0.847436 = <strong>8.4744 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.285; normalized 0.284999. 15.0 maximum points × 0.284999 = <strong>4.2750 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 77.235; normalized 0.774128. 20.0 maximum points × 0.774128 = <strong>15.4826 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 60.7603. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 62.6175. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 3,383,422.450. <strong>Age-adjusted family download proxy:</strong> 114,879.973.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 51.79 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 3,229,057.150. <strong>Age-adjusted family download proxy:</strong> 109,162.346.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 54.33 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
+</details></td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next">Qwen/Qwen3.8-Flash-Next</a></td>
+<td>Generative</td>
+<td>125B</td>
+<td>MoE</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 6B active parameters per token (publisher-reported); Multimodal; Stored tensors: 180.000B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 7,247</li><li><strong>Downloads (30d):</strong> 600,706</li></ul></details></td>
+<td><details>
+<summary><strong>62.4</strong></summary>
+<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
+<ul>
+<li><strong>Trending momentum:</strong> input 88.000; normalized 0.512864. 35.0 maximum points × 0.512864 = <strong>17.9502 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 744,966.132; normalized 0.900117. 20.0 maximum points × 0.900117 = <strong>18.0023 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 10,977.650; normalized 0.889327. 10.0 maximum points × 0.889327 = <strong>8.8933 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.082; normalized 0.082298. 15.0 maximum points × 0.082298 = <strong>1.2345 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 98.222; normalized 0.816325. 20.0 maximum points × 0.816325 = <strong>16.3265 points</strong>. Cohort maximum input: 278.155.</li>
+</ul>
+<p><strong>Total:</strong> 62.4068. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
+<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
+<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
+<p><strong>Weighted family downloads (30d):</strong> 22,027,385.825. <strong>Age-adjusted family download proxy:</strong> 744,966.132.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 108.09 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -168,24 +168,50 @@
 <td>Generative</td>
 <td>40B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 271</li><li><strong>Downloads (30d):</strong> 3,290</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 439</li><li><strong>Downloads (30d):</strong> 4,380</li></ul></details></td>
 <td><details>
-<summary><strong>59.8</strong></summary>
+<summary><strong>59.3</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 74.000; normalized 0.501442. 35.0 maximum points × 0.501442 = <strong>17.5505 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 21,412.080; normalized 0.659483. 20.0 maximum points × 0.659483 = <strong>13.1897 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 310.250; normalized 0.549226. 10.0 maximum points × 0.549226 = <strong>5.4923 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.876; normalized 0.876248. 15.0 maximum points × 0.876248 = <strong>13.1437 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 17.613; normalized 0.519864. 20.0 maximum points × 0.519864 = <strong>10.3973 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 82.000; normalized 0.504889. 35.0 maximum points × 0.504889 = <strong>17.6711 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 15,278.444; normalized 0.641366. 20.0 maximum points × 0.641366 = <strong>12.8273 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 480.500; normalized 0.590441. 10.0 maximum points × 0.590441 = <strong>5.9044 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.826; normalized 0.826401. 15.0 maximum points × 0.826401 = <strong>12.3960 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 18.368; normalized 0.526231. 20.0 maximum points × 0.526231 = <strong>10.5246 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 59.7734. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 59.3235. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 107,602.800. <strong>Age-adjusted family download proxy:</strong> 21,412.080.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 5.72 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 115,472.300. <strong>Age-adjusted family download proxy:</strong> 15,278.444.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 8.25 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+</details></td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/Qwen/Qwen3.5-9B-Base">Qwen/Qwen3.5-9B-Base</a></td>
+<td>Generative</td>
+<td>9B</td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: Dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 163</li><li><strong>Downloads (30d):</strong> 212,154</li></ul></details></td>
+<td><details>
+<summary><strong>59.0</strong></summary>
+<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
+<ul>
+<li><strong>Trending momentum:</strong> input 221.400; normalized 0.617506. 35.0 maximum points × 0.617506 = <strong>21.6127 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 269,290.395; normalized 0.832378. 20.0 maximum points × 0.832378 = <strong>16.6476 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 4,364.136; normalized 0.801166. 10.0 maximum points × 0.801166 = <strong>8.0117 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.001; normalized 0.001326. 15.0 maximum points × 0.001326 = <strong>0.0199 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 34.838; normalized 0.635503. 20.0 maximum points × 0.635503 = <strong>12.7101 points</strong>. Cohort maximum input: 278.155.</li>
+</ul>
+<p><strong>Total:</strong> 59.0019. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
+<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
+<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
+<p><strong>Weighted family downloads (30d):</strong> 7,998,616.875. <strong>Age-adjusted family download proxy:</strong> 269,290.395.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 286.76 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
 <tr>
@@ -193,75 +219,50 @@
 <td>Generative</td>
 <td>8B</td>
 <td>Dense</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: dense; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 332</li><li><strong>Downloads (30d):</strong> 2,217</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation</p><p>Architecture: Dense; Single-modality inputs; Stored tensors: 9.032B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 516</li><li><strong>Downloads (30d):</strong> 3,656</li></ul></details></td>
 <td><details>
-<summary><strong>57.8</strong></summary>
+<summary><strong>57.9</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 225.000; normalized 0.629553. 35.0 maximum points × 0.629553 = <strong>22.0343 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 2,575.765; normalized 0.519444. 20.0 maximum points × 0.519444 = <strong>10.3889 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 333.000; normalized 0.555975. 10.0 maximum points × 0.555975 = <strong>5.5597 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.922; normalized 0.921925. 15.0 maximum points × 0.921925 = <strong>13.8289 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 4.390; normalized 0.299520. 20.0 maximum points × 0.299520 = <strong>5.9904 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 282.000; normalized 0.645039. 35.0 maximum points × 0.645039 = <strong>22.5764 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 1,471.101; normalized 0.485601. 20.0 maximum points × 0.485601 = <strong>9.7120 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 517.750; normalized 0.597564. 10.0 maximum points × 0.597564 = <strong>5.9756 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.869; normalized 0.869480. 15.0 maximum points × 0.869480 = <strong>13.0422 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 5.344; normalized 0.328038. 20.0 maximum points × 0.328038 = <strong>6.5608 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 57.8022. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 57.8670. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 5,528.100. <strong>Age-adjusted family download proxy:</strong> 2,575.765.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 3.52 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 7,343.550. <strong>Age-adjusted family download proxy:</strong> 1,471.101.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 6.05 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/Qwen/Qwen3.5-9B-Base">Qwen/Qwen3.5-9B-Base</a></td>
+<td><a href="https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507">Qwen/Qwen3-4B-Instruct-2507</a></td>
 <td>Generative</td>
-<td>9B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 160</li><li><strong>Downloads (30d):</strong> 225,254</li></ul></details></td>
+<td>4B</td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: Dense; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,073</li><li><strong>Downloads (30d):</strong> 17,057,274</li></ul></details></td>
 <td><details>
-<summary><strong>57.7</strong></summary>
+<summary><strong>55.9</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 153.900; normalized 0.585679. 35.0 maximum points × 0.585679 = <strong>20.4988 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 281,785.041; normalized 0.829922. 20.0 maximum points × 0.829922 = <strong>16.5984 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 4,335.858; normalized 0.801260. 10.0 maximum points × 0.801260 = <strong>8.0126 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.001; normalized 0.001406. 15.0 maximum points × 0.001406 = <strong>0.0211 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 32.831; normalized 0.626100. 20.0 maximum points × 0.626100 = <strong>12.5220 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 28.350; normalized 0.386112. 35.0 maximum points × 0.386112 = <strong>13.5139 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 634,051.024; normalized 0.889385. 20.0 maximum points × 0.889385 = <strong>17.7877 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 1,471.375; normalized 0.697283. 10.0 maximum points × 0.697283 = <strong>6.9728 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.000; normalized 0.000012. 15.0 maximum points × 0.000012 = <strong>0.0002 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 142.952; normalized 0.882402. 20.0 maximum points × 0.882402 = <strong>17.6480 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 57.6529. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 55.9227. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 8,298,318.242. <strong>Age-adjusted family download proxy:</strong> 281,785.041.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 284.23 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 18,895,997.233. <strong>Age-adjusted family download proxy:</strong> 634,051.024.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 491.98 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
-</details></td>
-</tr>
-<tr>
-<td><a href="https://huggingface.co/google/gemma-4-E4B">google/gemma-4-E4B</a></td>
-<td>Generative</td>
-<td>5B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p><p>Architecture: MoE; 3.8B active parameters per token (publisher-reported); Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 536</li><li><strong>Downloads (30d):</strong> 359,303</li></ul></details></td>
-<td><details>
-<summary><strong>57.2</strong></summary>
-<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
-<ul>
-<li><strong>Trending momentum:</strong> input 402.300; normalized 0.696816. 35.0 maximum points × 0.696816 = <strong>24.3886 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 158,202.044; normalized 0.791745. 20.0 maximum points × 0.791745 = <strong>15.8349 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 1,676.750; normalized 0.710399. 10.0 maximum points × 0.710399 = <strong>7.1040 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.002; normalized 0.001548. 15.0 maximum points × 0.001548 = <strong>0.0232 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 15.086; normalized 0.493918. 20.0 maximum points × 0.493918 = <strong>9.8784 points</strong>. Cohort maximum input: 276.077.</li>
-</ul>
-<p><strong>Total:</strong> 57.2290. The total uses unrounded normalized signals; displayed values are rounded.</p>
-<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
-<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
-<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 4,732,102.850. <strong>Age-adjusted family download proxy:</strong> 158,202.044.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 280.07 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
@@ -269,50 +270,75 @@
 <td>Generative</td>
 <td>2.8T</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,925</li><li><strong>Downloads (30d):</strong> 139,722</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 2800B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 2,003</li><li><strong>Downloads (30d):</strong> 147,459</li></ul></details></td>
 <td><details>
-<summary><strong>52.6</strong></summary>
+<summary><strong>55.1</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 38.500; normalized 0.426974. 35.0 maximum points × 0.426974 = <strong>14.9441 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 9,591.237; normalized 0.606373. 20.0 maximum points × 0.606373 = <strong>12.1275 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 2,103.250; normalized 0.732070. 10.0 maximum points × 0.732070 = <strong>7.3207 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.438; normalized 0.438005. 15.0 maximum points × 0.438005 = <strong>6.5701 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 25.350; normalized 0.581669. 20.0 maximum points × 0.581669 = <strong>11.6334 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 90.000; normalized 0.515403. 35.0 maximum points × 0.515403 = <strong>18.0391 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 8,944.428; normalized 0.605726. 20.0 maximum points × 0.605726 = <strong>12.1145 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 2,193.000; normalized 0.735408. 10.0 maximum points × 0.735408 = <strong>7.3541 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.413; normalized 0.413088. 15.0 maximum points × 0.413088 = <strong>6.1963 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 23.927; normalized 0.571038. 20.0 maximum points × 0.571038 = <strong>11.4208 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 52.5957. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 55.1248. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 207,103.350. <strong>Age-adjusted family download proxy:</strong> 9,591.237.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 35.73 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 217,033.450. <strong>Age-adjusted family download proxy:</strong> 8,944.428.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 38.26 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">zai-org/GLM-5.3-Flash</a></td>
+<td><a href="https://huggingface.co/Qwen/Qwen3.5-4B-Base">Qwen/Qwen3.5-4B-Base</a></td>
 <td>Generative</td>
-<td>321B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 3,244</li><li><strong>Downloads (30d):</strong> 5,482,947</li></ul></details></td>
+<td>4B</td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: Dense; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 130</li><li><strong>Downloads (30d):</strong> 240,391</li></ul></details></td>
 <td><details>
-<summary><strong>51.6</strong></summary>
+<summary><strong>53.7</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 26.000; normalized 0.382786. 35.0 maximum points × 0.382786 = <strong>13.3975 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 231,652.383; normalized 0.816966. 20.0 maximum points × 0.816966 = <strong>16.3393 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 4,265.000; normalized 0.799684. 10.0 maximum points × 0.799684 = <strong>7.9968 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.089; normalized 0.089156. 15.0 maximum points × 0.089156 = <strong>1.3373 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 33.167; normalized 0.627859. 20.0 maximum points × 0.627859 = <strong>12.5572 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 66.780; normalized 0.481743. 35.0 maximum points × 0.481743 = <strong>16.8610 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 143,459.535; normalized 0.790456. 20.0 maximum points × 0.790456 = <strong>15.8091 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 843.292; normalized 0.644123. 10.0 maximum points × 0.644123 = <strong>6.4412 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.001; normalized 0.001353. 15.0 maximum points × 0.001353 = <strong>0.0203 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 59.895; normalized 0.729638. 20.0 maximum points × 0.729638 = <strong>14.5928 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 51.6282. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 53.7244. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 6,912,477.000. <strong>Age-adjusted family download proxy:</strong> 231,652.383.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 104.63 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 4,194,143.508. <strong>Age-adjusted family download proxy:</strong> 143,459.535.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 285.89 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
+</details></td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/google/gemma-4-E4B">google/gemma-4-E4B</a></td>
+<td>Generative</td>
+<td>5B</td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> Multimodal generation; supported modalities need verification; reasoning, coding, tool use</p><p>Architecture: Dense; Multimodal; Stored tensors: 7.996B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 547</li><li><strong>Downloads (30d):</strong> 309,109</li></ul></details></td>
+<td><details>
+<summary><strong>53.5</strong></summary>
+<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
+<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
+<ul>
+<li><strong>Trending momentum:</strong> input 178.200; normalized 0.592829. 35.0 maximum points × 0.592829 = <strong>20.7490 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 158,374.861; normalized 0.797040. 20.0 maximum points × 0.797040 = <strong>15.9408 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 1,949.000; normalized 0.724139. 10.0 maximum points × 0.724139 = <strong>7.2414 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.001; normalized 0.001460. 15.0 maximum points × 0.001460 = <strong>0.0219 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 13.852; normalized 0.479095. 20.0 maximum points × 0.479095 = <strong>9.5819 points</strong>. Cohort maximum input: 278.155.</li>
+</ul>
+<p><strong>Total:</strong> 53.5350. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
+<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
+<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
+<p><strong>Weighted family downloads (30d):</strong> 4,744,383.600. <strong>Age-adjusted family download proxy:</strong> 158,374.861.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 282.61 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
@@ -320,49 +346,49 @@
 <td>Generative</td>
 <td>594B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 685</li><li><strong>Downloads (30d):</strong> 209,788</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 17B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 700</li><li><strong>Downloads (30d):</strong> 217,692</li></ul></details></td>
 <td><details>
-<summary><strong>51.4</strong></summary>
+<summary><strong>52.4</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 30.000; normalized 0.398831. 35.0 maximum points × 0.398831 = <strong>13.9591 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 11,031.814; normalized 0.615627. 20.0 maximum points × 0.615627 = <strong>12.3125 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 746.500; normalized 0.633049. 10.0 maximum points × 0.633049 = <strong>6.3305 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.466; normalized 0.465670. 15.0 maximum points × 0.465670 = <strong>6.9851 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 26.490; normalized 0.589201. 20.0 maximum points × 0.589201 = <strong>11.7840 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 46.000; normalized 0.439911. 35.0 maximum points × 0.439911 = <strong>15.3969 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 10,707.780; normalized 0.617703. 20.0 maximum points × 0.617703 = <strong>12.3541 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 763.000; normalized 0.634571. 10.0 maximum points × 0.634571 = <strong>6.3457 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.439; normalized 0.439179. 15.0 maximum points × 0.439179 = <strong>6.5877 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 25.807; normalized 0.583951. 20.0 maximum points × 0.583951 = <strong>11.6790 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 51.3712. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 52.3634. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 266,185.700. <strong>Age-adjusted family download proxy:</strong> 11,031.814.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 33.08 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 277,868.550. <strong>Age-adjusted family download proxy:</strong> 10,707.780.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 35.61 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/Qwen/Qwen3.5-4B-Base">Qwen/Qwen3.5-4B-Base</a></td>
+<td><a href="https://huggingface.co/zai-org/GLM-5.3-Flash">zai-org/GLM-5.3-Flash</a></td>
 <td>Generative</td>
-<td>4B</td>
+<td>321B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal; Stored tensors: 4.660B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 129</li><li><strong>Downloads (30d):</strong> 293,293</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: MoE; 18B active parameters per token (publisher-reported); Multimodal; Using Hub-reported model size from stored tensor elements; Quantized checkpoint: Hub-displayed size may differ from the logical parameter count because of packing/scales</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 3,252</li><li><strong>Downloads (30d):</strong> 5,443,556</li></ul></details></td>
 <td><details>
-<summary><strong>51.0</strong></summary>
+<summary><strong>51.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 36.900; normalized 0.422171. 35.0 maximum points × 0.422171 = <strong>14.7760 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 119,575.771; normalized 0.773232. 20.0 maximum points × 0.773232 = <strong>15.4646 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 693.375; normalized 0.625996. 10.0 maximum points × 0.625996 = <strong>6.2600 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.001; normalized 0.001435. 15.0 maximum points × 0.001435 = <strong>0.0215 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 56.875; normalized 0.721565. 20.0 maximum points × 0.721565 = <strong>14.4313 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 27.900; normalized 0.384346. 35.0 maximum points × 0.384346 = <strong>13.4521 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 231,135.153; normalized 0.822207. 20.0 maximum points × 0.822207 = <strong>16.4441 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 4,285.000; normalized 0.799417. 10.0 maximum points × 0.799417 = <strong>7.9942 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.084; normalized 0.084084. 15.0 maximum points × 0.084084 = <strong>1.2613 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 31.972; normalized 0.620702. 20.0 maximum points × 0.620702 = <strong>12.4140 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 50.9534. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 51.5657. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 3,408,605.350. <strong>Age-adjusted family download proxy:</strong> 119,575.771.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 283.35 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 6,910,430.750. <strong>Age-adjusted family download proxy:</strong> 231,135.153.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 107.16 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -370,51 +396,25 @@
 <td><a href="https://huggingface.co/Qwen/Qwen3-0.6B-Base">Qwen/Qwen3-0.6B-Base</a></td>
 <td>Generative</td>
 <td>1B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 222</li><li><strong>Downloads (30d):</strong> 447,550</li></ul></details></td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: Dense; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 224</li><li><strong>Downloads (30d):</strong> 469,132</li></ul></details></td>
 <td><details>
-<summary><strong>50.8</strong></summary>
+<summary><strong>51.0</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 22.500; normalized 0.366661. 35.0 maximum points × 0.366661 = <strong>12.8331 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 835,664.408; normalized 0.901816. 20.0 maximum points × 0.901816 = <strong>18.0363 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 1,873.483; normalized 0.721007. 10.0 maximum points × 0.721007 = <strong>7.2101 points</strong>. Cohort maximum input: 34,618.275.</li>
+<li><strong>Trending momentum:</strong> input 22.500; normalized 0.360713. 35.0 maximum points × 0.360713 = <strong>12.6250 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 813,456.723; normalized 0.905972. 20.0 maximum points × 0.905972 = <strong>18.1194 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 1,910.308; normalized 0.722223. 10.0 maximum points × 0.722223 = <strong>7.2222 points</strong>. Cohort maximum input: 34,943.275.</li>
 <li><strong>Recency:</strong> input 0.000; normalized 0.000001. 15.0 maximum points × 0.000001 = <strong>0.0000 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 34.937; normalized 0.636840. 20.0 maximum points × 0.636840 = <strong>12.7368 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 37.809; normalized 0.649647. 20.0 maximum points × 0.649647 = <strong>12.9929 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 50.8164. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 50.9596. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 24,364,535.984. <strong>Age-adjusted family download proxy:</strong> 835,664.408.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 589.75 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
-<p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
-</details></td>
-</tr>
-<tr>
-<td><a href="https://huggingface.co/Qwen/Qwen3-4B-Base">Qwen/Qwen3-4B-Base</a></td>
-<td>Generative</td>
-<td>4B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: MoE; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 113</li><li><strong>Downloads (30d):</strong> 480,238</li></ul></details></td>
-<td><details>
-<summary><strong>50.3</strong></summary>
-<p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
-<p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
-<ul>
-<li><strong>Trending momentum:</strong> input 41.400; normalized 0.435202. 35.0 maximum points × 0.435202 = <strong>15.2321 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 252,752.495; normalized 0.822731. 20.0 maximum points × 0.822731 = <strong>16.4546 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 566.312; normalized 0.606660. 10.0 maximum points × 0.606660 = <strong>6.0666 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.000; normalized 0.000001. 15.0 maximum points × 0.000001 = <strong>0.0000 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 32.673; normalized 0.625267. 20.0 maximum points × 0.625267 = <strong>12.5053 points</strong>. Cohort maximum input: 276.077.</li>
-</ul>
-<p><strong>Total:</strong> 50.2586. The total uses unrounded normalized signals; displayed values are rounded.</p>
-<p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
-<p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
-<p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 7,558,922.850. <strong>Age-adjusted family download proxy:</strong> 252,752.495.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 589.75 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 23,901,905.998. <strong>Age-adjusted family download proxy:</strong> 813,456.723.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 592.29 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
@@ -422,101 +422,102 @@
 <td><a href="https://huggingface.co/Qwen/Qwen3.5-0.8B-Base">Qwen/Qwen3.5-0.8B-Base</a></td>
 <td>Generative</td>
 <td>1B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: MoE; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 137</li><li><strong>Downloads (30d):</strong> 593,523</li></ul></details></td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding</p><p>Architecture: Dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 138</li><li><strong>Downloads (30d):</strong> 496,129</li></ul></details></td>
 <td><details>
-<summary><strong>49.4</strong></summary>
+<summary><strong>50.4</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 39.600; normalized 0.430164. 35.0 maximum points × 0.430164 = <strong>15.0557 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 84,664.944; normalized 0.750399. 20.0 maximum points × 0.750399 = <strong>15.0080 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 570.750; normalized 0.607405. 10.0 maximum points × 0.607405 = <strong>6.0741 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.001; normalized 0.001483. 15.0 maximum points × 0.001483 = <strong>0.0223 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 40.985; normalized 0.664495. 20.0 maximum points × 0.664495 = <strong>13.2899 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 48.600; normalized 0.446063. 35.0 maximum points × 0.446063 = <strong>15.6122 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 81,488.490; normalized 0.752804. 20.0 maximum points × 0.752804 = <strong>15.0561 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 573.750; normalized 0.607363. 10.0 maximum points × 0.607363 = <strong>6.0736 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.001; normalized 0.001399. 15.0 maximum points × 0.001399 = <strong>0.0210 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 45.059; normalized 0.680059. 20.0 maximum points × 0.680059 = <strong>13.6012 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 49.4499. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 50.3641. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 2,512,518.850. <strong>Age-adjusted family download proxy:</strong> 84,664.944.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 281.91 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 2,426,648.550. <strong>Age-adjusted family download proxy:</strong> 81,488.490.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 284.44 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 <p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF">soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF</a></td>
+<td><a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B-GGUF">openbmb/MiniCPM5-15B-A2.5B-GGUF</a></td>
 <td>Generative</td>
-<td>35B</td>
+<td>15B</td>
 <td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 87</li><li><strong>Downloads (30d):</strong> 87,560</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: MoE; 2.5B active parameters per token (publisher-reported); Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 357</li><li><strong>Downloads (30d):</strong> 152,700</li></ul></details></td>
 <td><details>
-<summary><strong>47.7</strong></summary>
+<summary><strong>49.1</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 49.000; normalized 0.454351. 35.0 maximum points × 0.454351 = <strong>15.9023 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 28,430.297; normalized 0.678231. 20.0 maximum points × 0.678231 = <strong>13.5646 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 87.000; normalized 0.428365. 10.0 maximum points × 0.428365 = <strong>4.2836 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.931; normalized 0.931314. 15.0 maximum points × 0.931314 = <strong>13.9697 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 0.000; normalized 0.000000. 20.0 maximum points × 0.000000 = <strong>0.0000 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 127.000; normalized 0.554384. 35.0 maximum points × 0.554384 = <strong>19.4034 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 7,180.375; normalized 0.591103. 20.0 maximum points × 0.591103 = <strong>11.8221 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 357.250; normalized 0.562178. 10.0 maximum points × 0.562178 = <strong>5.6218 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.603; normalized 0.602920. 15.0 maximum points × 0.602920 = <strong>9.0438 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 1.475; normalized 0.160925. 20.0 maximum points × 0.160925 = <strong>3.2185 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 47.7203. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 49.1096. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 87,560.000. <strong>Age-adjusted family download proxy:</strong> 28,430.297.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 3.08 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 154,064.750. <strong>Age-adjusted family download proxy:</strong> 7,180.375.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 21.90 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/openbmb/MiniCPM5-2B">openbmb/MiniCPM5-2B</a></td>
+<td><a href="https://huggingface.co/Qwen/Qwen3-8B-Base">Qwen/Qwen3-8B-Base</a></td>
 <td>Generative</td>
-<td>3B</td>
+<td>8B</td>
 <td>Dense</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding, tool use</p><p>Architecture: dense; Single-modality inputs; Using Hub-reported model size from stored tensor elements</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 1,403</li><li><strong>Downloads (30d):</strong> 1,100,508</li></ul></details></td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose text generation and conversation; reasoning, coding</p><p>Architecture: Dense; Single-modality inputs</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 148</li><li><strong>Downloads (30d):</strong> 1,096,712</li></ul></details></td>
 <td><details>
-<summary><strong>47.0</strong></summary>
+<summary><strong>48.8</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 26.550; normalized 0.385128. 35.0 maximum points × 0.385128 = <strong>13.4795 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 41,113.463; normalized 0.702626. 20.0 maximum points × 0.702626 = <strong>14.0525 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 1,571.500; normalized 0.704201. 10.0 maximum points × 0.704201 = <strong>7.0420 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.118; normalized 0.118151. 15.0 maximum points × 0.118151 = <strong>1.7723 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 18.838; normalized 0.531192. 20.0 maximum points × 0.531192 = <strong>10.6238 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 35.550; normalized 0.411179. 35.0 maximum points × 0.411179 = <strong>14.3913 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 280,543.345; normalized 0.835103. 20.0 maximum points × 0.835103 = <strong>16.7021 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 985.112; normalized 0.658965. 10.0 maximum points × 0.658965 = <strong>6.5897 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.000; normalized 0.000001. 15.0 maximum points × 0.000001 = <strong>0.0000 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 21.978; normalized 0.556581. 20.0 maximum points × 0.556581 = <strong>11.1316 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 46.9701. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 48.8146. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 1,191,738.475. <strong>Age-adjusted family download proxy:</strong> 41,113.463.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 92.44 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 8,403,846.675. <strong>Age-adjusted family download proxy:</strong> 280,543.345.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 592.29 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p>Derivative scans were capped or incomplete; family counts are observed lower bounds.</p>
 </details></td>
 </tr>
 <tr>
-<td><a href="https://huggingface.co/unsloth/Qwen4-35B-A3B">unsloth/Qwen4-35B-A3B</a></td>
+<td><a href="https://huggingface.co/google/gemma-4-31B">google/gemma-4-31B</a></td>
 <td>Generative</td>
-<td>35B</td>
-<td>MoE</td>
-<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; coding, tool use</p><p>Architecture: MoE; 3B active parameters per token (publisher-reported); Multimodal; Stored tensors: 56.823B elements; differs from publisher count (auxiliary modules/packing/counting conventions)</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 35</li><li><strong>Downloads (30d):</strong> 4,956</li></ul></details></td>
+<td>31B</td>
+<td>Dense</td>
+<td><details><summary>Details</summary><p><strong>Purpose:</strong> General-purpose multimodal text and image understanding; reasoning, coding, tool use</p><p>Architecture: Dense; Multimodal</p><p><strong>Raw stats:</strong></p><ul><li><strong>Likes:</strong> 625</li><li><strong>Downloads (30d):</strong> 39,871</li></ul></details></td>
 <td><details>
-<summary><strong>46.7</strong></summary>
+<summary><strong>47.6</strong></summary>
 <p><strong>Ordering:</strong> Purpose group first, then descending score within each group. Group: general-purpose.</p>
 <p>Likes and 30-day downloads in Info are raw repository counters, not the ranking inputs below.</p>
 <ul>
-<li><strong>Trending momentum:</strong> input 34.000; normalized 0.412926. 35.0 maximum points × 0.412926 = <strong>14.4524 points</strong>. Cohort maximum input: 5,486.000.</li>
-<li><strong>Family download activity:</strong> input 5,120.142; normalized 0.564868. 20.0 maximum points × 0.564868 = <strong>11.2974 points</strong>. Cohort maximum input: 3,687,934.484.</li>
-<li><strong>Family likes:</strong> input 35.250; normalized 0.343512. 10.0 maximum points × 0.343512 = <strong>3.4351 points</strong>. Cohort maximum input: 34,618.275.</li>
-<li><strong>Recency:</strong> input 0.904; normalized 0.904190. 15.0 maximum points × 0.904190 = <strong>13.5629 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
-<li><strong>Recent derivative ecosystem:</strong> input 2.045; normalized 0.197972. 20.0 maximum points × 0.197972 = <strong>3.9594 points</strong>. Cohort maximum input: 276.077.</li>
+<li><strong>Trending momentum:</strong> input 35.100; normalized 0.409763. 35.0 maximum points × 0.409763 = <strong>14.3417 points</strong>. Cohort maximum input: 6,323.000.</li>
+<li><strong>Family download activity:</strong> input 177,088.859; normalized 0.804475. 20.0 maximum points × 0.804475 = <strong>16.0895 points</strong>. Cohort maximum input: 3,340,004.279.</li>
+<li><strong>Family likes:</strong> input 2,209.750; normalized 0.736135. 10.0 maximum points × 0.736135 = <strong>7.3614 points</strong>. Cohort maximum input: 34,943.275.</li>
+<li><strong>Recency:</strong> input 0.002; normalized 0.001794. 15.0 maximum points × 0.001794 = <strong>0.0269 points</strong>. Age decay is used directly, without logarithmic normalization.</li>
+<li><strong>Recent derivative ecosystem:</strong> input 14.572; normalized 0.487499. 20.0 maximum points × 0.487499 = <strong>9.7500 points</strong>. Cohort maximum input: 278.155.</li>
 </ul>
-<p><strong>Total:</strong> 46.7072. The total uses unrounded normalized signals; displayed values are rounded.</p>
+<p><strong>Total:</strong> 47.5695. The total uses unrounded normalized signals; displayed values are rounded.</p>
 <p>Except recency, normalization is ln(1 + input) / ln(1 + cohort maximum) across 40 ranked checkpoints. A zero cohort maximum produces a zero normalized signal.</p>
 <p><strong>Download calculation:</strong> each repository contributes its 30-day downloads / max(1, min(repository age in days, 30)). Unknown ages use 30. The base contributes fully; derivatives are weighted by relation and split equally across their resolved base roots. Each derivative uses its own age. This is an estimated activity proxy, not measured daily downloads.</p>
 <p>Derivative weights: quantized 0.35; adapter 0.80; fine-tune 1.00; merge 0.50; unknown 0.60.</p>
-<p><strong>Weighted family downloads (30d):</strong> 13,032.800. <strong>Age-adjusted family download proxy:</strong> 5,120.142.</p>
-<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 4.36 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
+<p><strong>Weighted family downloads (30d):</strong> 5,302,203.550. <strong>Age-adjusted family download proxy:</strong> 177,088.859.</p>
+<p><strong>Other inputs:</strong> family likes add 25% of derivative likes with lineage credit split across roots. Momentum is the maximum of base trending and 90% of derivative trending with the same lineage split. Recency is 2 raised to (-repository age / 30); this family's first official repository is approximately 273.67 days old. The ecosystem input measures recent adoption across external derivative publishers.</p>
 </details></td>
 </tr>
 </tbody>
@@ -545,17 +546,27 @@ The Model Radar workflow is scheduled for Mondays at **06:00 UTC**. It must be m
 </details>
 
 <details>
-<summary>Coverage warnings (10)</summary>
+<summary>Coverage warnings (20)</summary>
 
-- Incomplete lineage for EganAI/qwen3.5-9b-terminal-merge: at least one base could not be fetched
+- Incomplete lineage for Cyclone-Labs/Glittering-Inferno-31B: at least one base could not be fetched
+- Incomplete lineage for LibraxisAI/Qwen3.5-VL-122B-A10B-mlx-crk-mxfp4: at least one base could not be fetched
+- Incomplete lineage for LibraxisAI/Qwen3.5-VL-122B-A10B-mlx-crk-nvfp4: at least one base could not be fetched
 - Incomplete lineage for eulogik/prajna: at least one base could not be fetched
+- Incomplete lineage for foobarbif/Qwen4-35B-A3B-16GB-GGUF: at least one base could not be fetched
+- Incomplete lineage for justacoderwhocodes/Falcon-Perception-0.6B-GGUF: at least one base could not be fetched
 - Model profile card for yl4579/StyleTTS2-LJSpeech unavailable: HTTP 404
-- Unresolved ancestor darkc0de/Qwen3.5-9B-heretic: HTTP 404
+- Model profile config for Lightricks/LTX-2.5 unavailable: HTTP 403
+- Model profile config for google/magenta-realtime-3 unavailable: HTTP 404
+- Model profile config for google/medgemma-2-26B-A4B-it unavailable: HTTP 403
+- Model profile config for google/medgemma-2-E4B-it unavailable: HTTP 403
+- Model profile config for ideogram-ai/Ideogram-4.6-dev unavailable: HTTP 403
+- Model profile config for openbmb/MiniCPM5-15B-A2.5B-GGUF unavailable: HTTP 404
+- Model profile config for soyaakinohara/Qwen4-35B-A3B-Uncensored-ja-fixed-MXFP4-GGUF unavailable: HTTP 404
+- Model profile config for yl4579/StyleTTS2-LJSpeech unavailable: HTTP 404
+- Unresolved ancestor Cyclone-Labs/Ashen-Arcanum-31B: HTTP 404
+- Unresolved ancestor dealignai/Qwen3.5-VL-122B-A10B-8bit-MLX-CRACK: HTTP 404
 - Unresolved ancestor google/gemma-4: HTTP 404
-- Unresolved ancestor llmfan46/Qwen3.5-9B-ultimate-irrefusable-heretic: HTTP 404
-- Unresolved ancestor llmfan46/Qwen3.5-9B-ultra-heretic: HTTP 404
-- Unresolved ancestor lugman-madhiai/Qwen3.5-9B-MHS-Interleaved: HTTP 404
-- Unresolved ancestor osirisbrain/OsirisCortex-v6: HTTP 404
-- Unresolved ancestor zenlm/zen4: HTTP 404
+- Unresolved ancestor incoai/Qwen4-35B-A3B-DFlash-2: HTTP 404
+- Unresolved ancestor tiiuae/Falcon-Perception-0.6B: HTTP 404
 
 </details>
