@@ -2,12 +2,7 @@
 
 Audited revision: `a083904b25d3c248d81b621f02d0f2eafab3a763`.
 
-This source review lists model computation intentionally run on the host on supported Spyre paths. It is not a runtime trace. It excludes transfers, setup, mask and cache bookkeeping, CPU reference execution, backend fallbacks, and ordinary token selection.
-
-- Total adapters: 58
-- With confirmed offloads: 54, including 1 partial review
-- Without declared model offloads: 4 (6.9%)
-- Unknown: 0
+CPU offloading rate over adapters: 54/58 (93.1%).
 
 [[Browse by operation|CPU-Offloading-by-Operation]]
 
@@ -73,6 +68,8 @@ This source review lists model computation intentionally run on the host on supp
 | [xpress_qwen3][xpress_qwen3] | `Qwen3Config` | [`dspark.context_rms_norm`][draft-norm], [`rope.rotation_lookup`][rope], [`torch.einsum`][xpress-einsum], [`torch.nn.functional.embedding`][xpress-embedding], [`torch.nn.functional.linear`][draft-linear], [`torch.topk`][xpress-topk], [`xpress.draft_score_refinement`][xpress-einsum] |
 
 ## Scope notes
+
+This source review lists model computation intentionally run on the host on supported Spyre paths. It is not a runtime trace. It excludes transfers, setup, mask and cache bookkeeping, CPU reference execution, backend fallbacks, and ordinary token selection.
 
 - `rope.rotation_lookup` is the host lookup on the non-frozen path. Three-axis Qwen vision lookup has a separate entry. Dense Qwen3.5 DeltaNet runs on Spyre: the eager host convolution and recurrence in the reference branch are not counted.
 - Qwen4 sparse indexer work is conditional: dense attention bypasses it. The listed Qwen MoE routing operations are the single-token decode path, not expert execution on the CPU.
